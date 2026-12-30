@@ -121,10 +121,10 @@ input[type="number"] { -moz-appearance: textfield; }
 
 /* Layout & Display */
 .block { display: block; }
-.hidden { display: none; }
 .flex { display: flex; }
 .inline-flex { display: inline-flex; }
 .grid { display: grid; }
+.hidden { display: none; }
 .flex-col { flex-direction: column; }
 .flex-wrap { flex-wrap: wrap; }
 .flex-1 { flex: 1 1 0%; }
