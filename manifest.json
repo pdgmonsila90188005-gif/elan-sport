@@ -1,0 +1,20 @@
+{
+  "name": "Élan — Suivi d'entraînement et fitness",
+  "short_name": "Élan",
+  "description": "Application de suivi d'entraînement, programmes, minuteur HIIT et statistiques de progression.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0d1117",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
